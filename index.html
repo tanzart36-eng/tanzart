@@ -149,11 +149,11 @@
     <!-- ==================== НАВІГАЦІЯ (HEADER) ==================== -->
     <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-brand-black/80 backdrop-blur-md border-b border-brand-border/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
+            <div class="flex items-center justify-between gap-4 h-20">
                 
                 <!-- SVG Логотип TANZART -->
-                <a href="#hero" class="flex items-center group focus:outline-none" aria-label="TANZART Головна">
-                    <svg class="h-10 sm:h-11 w-auto transition-transform duration-300 group-hover:scale-105" viewBox="0 0 380 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <a href="#hero" class="flex items-center group focus:outline-none shrink-0" aria-label="TANZART Головна">
+                    <svg class="h-9 sm:h-10 xl:h-11 w-auto transition-transform duration-300 group-hover:scale-105" viewBox="0 0 380 80" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <linearGradient id="metalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                                 <stop offset="0%" stop-color="#FFFFFF"/>
@@ -187,17 +187,17 @@
                 </a>
 
                 <!-- Десктопне меню -->
-                <nav class="hidden lg:flex items-center gap-5 xl:gap-7 shrink-0">
+                <nav class="hidden lg:flex items-center gap-4 xl:gap-6 shrink-0">
                     <a href="#services" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Послуги</a>
                     <a href="#advantages" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Переваги</a>
                     <a href="#portfolio" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Портфоліо</a>
                     <a href="#calculator" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Калькулятор</a>
-                    <a href="#process" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Як ми працюємо</a>
+                    <a href="#process" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Процес</a>
                     <a href="#contacts" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Контакти</a>
                 </nav>
 
                 <!-- Телефон та Кнопка CTA (Десктоп) -->
-                <div class="hidden md:flex items-center gap-2.5 xl:gap-3 shrink-0">
+                <div class="hidden md:flex items-center gap-2 xl:gap-2.5 shrink-0">
                     <a href="tel:+380637251354" class="flex items-center gap-2 text-white hover:text-brand-cyan transition-colors font-semibold text-xs xl:text-sm tracking-wide whitespace-nowrap shrink-0">
                         <span class="w-8 h-8 rounded-full bg-brand-blue/15 border border-brand-blue/40 flex items-center justify-center text-brand-cyan shrink-0">
                             <i class="fa-solid fa-phone text-xs"></i>
@@ -213,8 +213,8 @@
                     <a href="https://www.tiktok.com/@taras_5974" target="_blank" rel="noopener noreferrer" aria-label="TikTok TANZART" class="w-8 h-8 xl:w-9 xl:h-9 rounded-lg bg-brand-graphite border border-brand-border hover:border-brand-cyan/60 flex items-center justify-center text-white transition-colors shrink-0">
                         <i class="fa-brands fa-tiktok text-sm xl:text-base"></i>
                     </a>
-                    <a href="#contacts" class="btn-cyber px-4 xl:px-5 py-2.5 rounded-lg bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-bold text-xs xl:text-sm shadow-neon-sm hover:shadow-neon transition-all whitespace-nowrap shrink-0">
-                        Замовити консультацію
+                    <a href="#contacts" class="btn-cyber px-3.5 xl:px-5 py-2.5 rounded-lg bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-bold text-xs xl:text-sm shadow-neon-sm hover:shadow-neon transition-all whitespace-nowrap shrink-0">
+                        Консультація
                     </a>
                 </div>
 
@@ -261,7 +261,7 @@
 
     <!-- ==================== ГОЛОВНИЙ ЕКРАН (HERO) ==================== -->
     <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-brand-black">
-        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-65 pointer-events-none" style="background-image: url('images/hero-bg.jpg');"></div>
+        <div id="hero-bg" class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-65 pointer-events-none"></div>
         <div class="absolute inset-0 bg-gradient-to-r from-brand-black/90 via-brand-black/65 to-brand-black/25 pointer-events-none"></div>
         <div class="absolute inset-0 bg-diagonal-pattern opacity-60"></div>
         <div class="hero-glow -top-32 -right-32"></div>
@@ -651,7 +651,7 @@
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-xl bg-brand-graphite/80 border border-brand-blue/35">
                     <div>
                         <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Орієнтовна вартість</div>
-                        <div id="calc-price" class="font-display font-extrabold text-xl sm:text-2xl text-brand-cyan mt-0.5">від 7 000 до 12 000 грн</div>
+                        <div id="calc-price" class="font-display font-extrabold text-xl sm:text-2xl text-brand-cyan mt-0.5">від 4 500 до 8 000 грн</div>
                     </div>
                     <button type="button" id="apply-calc-btn" class="btn-cyber px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-extrabold text-sm shadow-neon-sm whitespace-nowrap">
                         Передати в заявку ↓
@@ -893,6 +893,30 @@
     <!-- JavaScript -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
+            // 0. Автопідбір фону Hero (images/ та зображення/ + різні регістри/формати)
+            const heroBg = document.getElementById('hero-bg');
+            if (heroBg) {
+                const heroDirs = ['images', 'зображення'];
+                const heroExts = ['.jpg', '.JPG', '.jpeg', '.JPEG', '.png', '.PNG', '.webp', '.WEBP'];
+                const heroCandidates = [];
+                heroDirs.forEach(dir => {
+                    heroExts.forEach(ext => heroCandidates.push(`${dir}/hero-bg${ext}`));
+                });
+
+                let hIdx = 0;
+                const tryHero = () => {
+                    if (hIdx >= heroCandidates.length) return;
+                    const url = heroCandidates[hIdx++];
+                    const probe = new Image();
+                    probe.onload = () => {
+                        heroBg.style.backgroundImage = `url('${url}')`;
+                    };
+                    probe.onerror = tryHero;
+                    probe.src = url;
+                };
+                tryHero();
+            }
+
             // 1. Мобільне меню
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
@@ -934,21 +958,21 @@
 
             // 3. Блоки напрямків + галерея + Lightbox (стрілки + Esc)
             const categoryMeta = {
-                branding:  { label: 'Брендування',      folder: 'images/branding',  serviceOption: 'Брендування автомобілів' },
-                wrapping:  { label: 'Поклейка авто',    folder: 'images/wrapping',  serviceOption: 'Поклейка плівки на автомобілі' },
-                outdoor:   { label: 'Зовнішня реклама', folder: 'images/outdoor',   serviceOption: 'Зовнішня поклейка реклами' },
-                detailing: { label: 'Хімчистка',        folder: 'images/detailing', serviceOption: 'Хімчистка авто' }
+                branding:  { label: 'Брендування',      folders: ['images/branding',  'зображення/branding'],  serviceOption: 'Брендування автомобілів' },
+                wrapping:  { label: 'Поклейка авто',    folders: ['images/wrapping',  'зображення/wrapping'],  serviceOption: 'Поклейка плівки на автомобілі' },
+                outdoor:   { label: 'Зовнішня реклама', folders: ['images/outdoor',   'зображення/outdoor'],   serviceOption: 'Зовнішня поклейка реклами' },
+                detailing: { label: 'Хімчистка',        folders: ['images/detailing', 'зображення/detailing'], serviceOption: 'Хімчистка авто' }
             };
 
             const MAX_PHOTOS_PER_BLOCK = 50;
-            const makeNumberedPhotos = (folder, count = MAX_PHOTOS_PER_BLOCK) =>
-                Array.from({ length: count }, (_, i) => `${folder}/${i + 1}.jpg`);
+            const makeNumberedBases = (folders, count = MAX_PHOTOS_PER_BLOCK) =>
+                Array.from({ length: count }, (_, i) => folders.map(folder => `${folder}/${i + 1}`));
 
             const defaultPhotos = {
-                branding:  makeNumberedPhotos('images/branding', MAX_PHOTOS_PER_BLOCK),
-                wrapping:  makeNumberedPhotos('images/wrapping', MAX_PHOTOS_PER_BLOCK),
-                outdoor:   makeNumberedPhotos('images/outdoor', MAX_PHOTOS_PER_BLOCK),
-                detailing: makeNumberedPhotos('images/detailing', MAX_PHOTOS_PER_BLOCK)
+                branding:  makeNumberedBases(categoryMeta.branding.folders, MAX_PHOTOS_PER_BLOCK),
+                wrapping:  makeNumberedBases(categoryMeta.wrapping.folders, MAX_PHOTOS_PER_BLOCK),
+                outdoor:   makeNumberedBases(categoryMeta.outdoor.folders, MAX_PHOTOS_PER_BLOCK),
+                detailing: makeNumberedBases(categoryMeta.detailing.folders, MAX_PHOTOS_PER_BLOCK)
             };
 
             const customPhotos = {
@@ -1028,10 +1052,18 @@
 
             const EXTS = ['.jpg', '.JPG', '.jpeg', '.JPEG', '.png', '.PNG', '.webp', '.WEBP'];
 
-            function buildCandidates(baseNoExt) {
-                if (baseNoExt.startsWith('blob:') || baseNoExt.startsWith('data:')) return [baseNoExt];
-                const clean = baseNoExt.replace(/\.(jpe?g|png|webp)$/i, '');
-                return EXTS.map(ext => clean + ext);
+            function buildCandidates(baseOrBases) {
+                const bases = Array.isArray(baseOrBases) ? baseOrBases : [baseOrBases];
+                const out = [];
+                bases.forEach(base => {
+                    if (base.startsWith('blob:') || base.startsWith('data:')) {
+                        out.push(base);
+                    } else {
+                        const clean = base.replace(/\.(jpe?g|png|webp)$/i, '');
+                        EXTS.forEach(ext => out.push(clean + ext));
+                    }
+                });
+                return out;
             }
 
             function loadImageWithCandidates(img, candidates, onSuccess, onAllFailed) {
@@ -1064,14 +1096,11 @@
                         img.dataset.resolvedSrc = customFirst.src;
                         return;
                     }
-                    const folder = categoryMeta[cat] ? categoryMeta[cat].folder : `images/${cat}`;
-                    const candidates = [
-                        ...buildCandidates(`${folder}/1`),
-                        ...buildCandidates(`${folder}/2`),
-                        ...buildCandidates(`${folder}/3`),
-                        ...buildCandidates(`${folder}/4`),
-                        ...buildCandidates(`${folder}/5`)
-                    ];
+                    const folders = categoryMeta[cat] ? categoryMeta[cat].folders : [`images/${cat}`, `зображення/${cat}`];
+                    const candidates = [];
+                    [1, 2, 3, 4, 5].forEach(num => {
+                        folders.forEach(folder => candidates.push(...buildCandidates(`${folder}/${num}`)));
+                    });
                     loadImageWithCandidates(
                         img,
                         candidates,
@@ -1112,7 +1141,7 @@
                 const uploaded = customPhotos[cat] || [];
                 const items = uploaded.length > 0
                     ? uploaded.map((item, idx) => ({ src: item.src, name: item.name || `${categoryMeta[cat].label} #${idx + 1}`, isDefault: false }))
-                    : (defaultPhotos[cat] || []).map((src, idx) => ({ src, name: `${categoryMeta[cat].label} #${idx + 1}`, isDefault: true }));
+                    : (defaultPhotos[cat] || []).map((bases, idx) => ({ src: bases, name: `${categoryMeta[cat].label} #${idx + 1}`, isDefault: true }));
 
                 const loadedSlides = [];
 
