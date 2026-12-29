@@ -956,7 +956,7 @@
 
             reveals.forEach(el => revealObserver.observe(el));
 
-            // 3. Блоки напрямків + галерея + Lightbox (стрілки + Esc)
+            // 3. Блоки напрямків + галерея + Lightbox (стрілки + Esc + фіксований порядок)
             const categoryMeta = {
                 branding:  { label: 'Брендування',      folders: ['images/branding',  'зображення/branding'],  serviceOption: 'Брендування автомобілів' },
                 wrapping:  { label: 'Поклейка авто',    folders: ['images/wrapping',  'зображення/wrapping'],  serviceOption: 'Поклейка плівки на автомобілі' },
@@ -1143,15 +1143,19 @@
                     ? uploaded.map((item, idx) => ({ src: item.src, name: item.name || `${categoryMeta[cat].label} #${idx + 1}`, isDefault: false }))
                     : (defaultPhotos[cat] || []).map((bases, idx) => ({ src: bases, name: `${categoryMeta[cat].label} #${idx + 1}`, isDefault: true }));
 
-                const loadedSlides = [];
+                const loadedSlidesByIndex = new Array(items.length).fill(null);
 
-                items.forEach(photo => {
+                function getOrderedSlides() {
+                    return loadedSlidesByIndex.filter(Boolean);
+                }
+
+                items.forEach((photo, idx) => {
                     const card = document.createElement('div');
                     card.className = 'group relative aspect-[4/3] rounded-2xl overflow-hidden bg-brand-card border border-brand-border hover:border-brand-cyan/60 transition-all duration-300 cursor-pointer';
 
                     const img = document.createElement('img');
                     img.alt = '';
-                    img.loading = 'lazy';
+                    img.loading = 'eager';
                     img.className = 'w-full h-full object-cover transition-transform duration-500 group-hover:scale-105';
 
                     const candidates = photo.isDefault ? buildCandidates(photo.src) : [photo.src];
@@ -1159,17 +1163,17 @@
                         img,
                         candidates,
                         (resolved) => {
-                            const slideObj = { src: resolved, caption: photo.name };
-                            loadedSlides.push(slideObj);
+                            loadedSlidesByIndex[idx] = { src: resolved, caption: photo.name };
                             card.addEventListener('click', () => {
-                                const idx = loadedSlides.indexOf(slideObj);
-                                openLightbox(loadedSlides, idx >= 0 ? idx : 0);
+                                const ordered = getOrderedSlides();
+                                const currentIdx = ordered.findIndex(s => s.src === resolved);
+                                openLightbox(ordered, currentIdx >= 0 ? currentIdx : 0);
                             });
                             galleryEmptyHint.classList.add('hidden');
                         },
                         () => {
                             card.remove();
-                            if (loadedSlides.length === 0 && portfolioGrid.children.length === 0) {
+                            if (getOrderedSlides().length === 0 && portfolioGrid.children.length === 0) {
                                 galleryEmptyHint.classList.remove('hidden');
                             }
                         }
