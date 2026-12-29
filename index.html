@@ -1,5 +1,3 @@
-index.html
-100%
 <!DOCTYPE html>
 <html lang="uk" class="scroll-smooth">
 <head>
@@ -50,14 +48,13 @@ index.html
     </script>
 
     <style>
-        /* Кастомні стилі для металево-неонової естетики TANZART */
         body {
             background-color: #050505;
             color: #e2e8f0;
             overflow-x: hidden;
+            padding-bottom: 84px;
         }
 
-        /* Металевий сріблястий градієнт для тексту */
         .text-metal {
             background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 45%, #64748b 50%, #94a3b8 80%, #e2e8f0 100%);
             -webkit-background-clip: text;
@@ -65,7 +62,6 @@ index.html
             background-clip: text;
         }
 
-        /* Синій неоновий градієнт для тексту */
         .text-neon-gradient {
             background: linear-gradient(90deg, #00d2ff 0%, #009dff 50%, #0066ff 100%);
             -webkit-background-clip: text;
@@ -73,21 +69,18 @@ index.html
             background-clip: text;
         }
 
-        /* Діагональна сітка / патерн для фону */
         .bg-diagonal-pattern {
             background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
                               linear-gradient(225deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%);
             background-size: 40px 40px;
         }
 
-        /* Неонова лінія розділювач */
         .neon-line {
             height: 2px;
             background: linear-gradient(90deg, transparent 0%, #009dff 30%, #00d2ff 50%, #009dff 70%, transparent 100%);
             box-shadow: 0 0 12px rgba(0, 157, 255, 0.8);
         }
 
-        /* Діагональний зріз для кнопок */
         .btn-cyber {
             position: relative;
             overflow: hidden;
@@ -107,7 +100,6 @@ index.html
             left: 100%;
         }
 
-        /* Анімація появи при скролі */
         .reveal {
             opacity: 0;
             transform: translateY(30px);
@@ -118,7 +110,6 @@ index.html
             transform: translateY(0);
         }
 
-        /* Кастомний скролбар */
         ::-webkit-scrollbar {
             width: 8px;
         }
@@ -133,7 +124,6 @@ index.html
             background: #009dff;
         }
 
-        /* Світіння за логотипом у Hero */
         .hero-glow {
             position: absolute;
             width: 600px;
@@ -145,7 +135,6 @@ index.html
             z-index: 0;
         }
 
-        /* Стан активного фільтру портфоліо */
         .filter-btn.active {
             background: linear-gradient(90deg, #009dff, #00d2ff);
             color: #050505;
@@ -182,23 +171,15 @@ index.html
                                 <feComposite in="SourceGraphic" in2="blur" operator="over"/>
                             </filter>
                         </defs>
-                        <!-- T -->
                         <path d="M8 10H64L59 20H40L32 52H20L28 20H4L8 10Z" fill="url(#metalGrad)"/>
-                        <!-- A (with blue triangle) -->
                         <path d="M82 10H98L116 52H102L98 42H78L71 52H57L82 10ZM83 32H94L90 21L83 32Z" fill="url(#metalGrad)"/>
                         <polygon points="88,28 81,52 96,52" fill="url(#blueGrad)" filter="url(#glowBlue)"/>
-                        <!-- N -->
                         <path d="M126 10H140L152 36L160 10H172L158 52H144L132 26L124 52H112L126 10Z" fill="url(#metalGrad)"/>
-                        <!-- Z (Blue Neon) -->
                         <path d="M180 10H230L226 20L192 42H220L216 52H166L170 42L204 20H176L180 10Z" fill="url(#blueGrad)" filter="url(#glowBlue)"/>
-                        <!-- A (with blue triangle) -->
                         <path d="M248 10H264L282 52H268L264 42H244L237 52H223L248 10ZM249 32H260L256 21L249 32Z" fill="url(#metalGrad)"/>
                         <polygon points="254,28 247,52 262,52" fill="url(#blueGrad)" filter="url(#glowBlue)"/>
-                        <!-- R -->
                         <path d="M292 10H326C336 10 342 16 339 26C337 32 332 36 325 38L334 52H320L312 39H301L297 52H285L292 10ZM304 29H318C323 29 326 27 327 24C328 21 325 19 321 19H307L304 29Z" fill="url(#metalGrad)"/>
-                        <!-- T -->
                         <path d="M342 10H380L376 20H362L354 52H342L350 20H338L342 10Z" fill="url(#metalGrad)"/>
-                        <!-- Subtitle line & text -->
                         <line x1="10" y1="67" x2="68" y2="67" stroke="#94A3B8" stroke-width="1.5"/>
                         <text x="190" y="71" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10.5" font-weight="600" letter-spacing="4.2">ADVERTISING &amp; PRODUCTION</text>
                         <line x1="312" y1="67" x2="370" y2="67" stroke="#94A3B8" stroke-width="1.5"/>
@@ -210,6 +191,7 @@ index.html
                     <a href="#services" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Послуги</a>
                     <a href="#advantages" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Переваги</a>
                     <a href="#portfolio" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Портфоліо</a>
+                    <a href="#calculator" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Калькулятор</a>
                     <a href="#process" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Як ми працюємо</a>
                     <a href="#contacts" class="text-xs xl:text-sm font-medium text-slate-300 hover:text-brand-cyan transition-colors whitespace-nowrap shrink-0">Контакти</a>
                 </nav>
@@ -249,6 +231,7 @@ index.html
                 <a href="#services" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Послуги</a>
                 <a href="#advantages" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Переваги</a>
                 <a href="#portfolio" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Портфоліо</a>
+                <a href="#calculator" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Калькулятор</a>
                 <a href="#process" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Як ми працюємо</a>
                 <a href="#contacts" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-brand-graphite hover:text-brand-cyan transition-colors">Контакти</a>
                 <div class="pt-4 border-t border-brand-border/60 flex flex-col space-y-3 px-2">
@@ -278,40 +261,33 @@ index.html
 
     <!-- ==================== ГОЛОВНИЙ ЕКРАН (HERO) ==================== -->
     <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-brand-black">
-        <!-- Фонове фото детейлінг-студії з логотипом -->
         <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-65 pointer-events-none" style="background-image: url('images/hero-bg.jpg');"></div>
         <div class="absolute inset-0 bg-gradient-to-r from-brand-black/90 via-brand-black/65 to-brand-black/25 pointer-events-none"></div>
-        <!-- Фонові акценти -->
         <div class="absolute inset-0 bg-diagonal-pattern opacity-60"></div>
         <div class="hero-glow -top-32 -right-32"></div>
         <div class="hero-glow bottom-0 -left-40 opacity-60"></div>
         
-        <!-- Діагональні геометричні лінії -->
         <div class="absolute top-20 right-[10%] w-[2px] h-[650px] bg-gradient-to-b from-transparent via-brand-blue/30 to-transparent rotate-[28deg] pointer-events-none"></div>
         <div class="absolute top-40 right-[6%] w-[1px] h-[500px] bg-gradient-to-b from-transparent via-slate-500/30 to-transparent rotate-[28deg] pointer-events-none"></div>
 
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div class="max-w-4xl">
-                <!-- Бейдж -->
                 <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-graphite/80 border border-brand-blue/40 mb-6 backdrop-blur-sm">
                     <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
                     <span class="text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-300">Advertising &amp; Production</span>
                 </div>
 
-                <!-- Головний заголовок -->
                 <h1 class="font-display font-black italic text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight mb-6">
                     <span class="text-metal block">TANZART —</span>
                     <span class="text-white block mt-1">Ваш бренд <span class="text-neon-gradient drop-shadow-[0_0_20px_rgba(0,157,255,0.4)]">у русі</span></span>
                 </h1>
 
-                <!-- Підзаголовок -->
                 <p class="text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed mb-10 font-light">
                     Професійна поклейка плівки на автомобілі, брендування комерційного транспорту, зовнішня поклейка реклами та глибока хімчистка салону з гарантією результату.
                 </p>
 
-                <!-- Кнопки дії -->
                 <div class="flex flex-col sm:flex-row gap-4 mb-16">
-                    <a href="#contacts" class="btn-cyber inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-extrabold text-base shadow-neon hover:scale-[1.02] transition-transform">
+                    <a href="#calculator" class="btn-cyber inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-extrabold text-base shadow-neon hover:scale-[1.02] transition-transform">
                         <i class="fa-solid fa-calculator mr-2.5"></i>
                         Розрахувати вартість
                     </a>
@@ -322,7 +298,6 @@ index.html
                 </div>
             </div>
 
-            <!-- Динамічні факти знизу -->
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-brand-border/80">
                 <div class="bg-brand-graphite/50 backdrop-blur-sm border border-brand-border/60 rounded-xl p-5 hover:border-brand-blue/40 transition-colors">
                     <div class="text-brand-cyan text-2xl mb-2"><i class="fa-solid fa-shield-halved"></i></div>
@@ -360,7 +335,6 @@ index.html
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-                <!-- Послуга 1 -->
                 <div class="reveal group relative bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-brand-blue/60 hover:shadow-card-hover transition-all duration-300 overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-brand-blue/5 rounded-bl-full -mr-6 -mt-6 transition-transform duration-500 group-hover:scale-150"></div>
                     <div class="w-14 h-14 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-2xl mb-6 group-hover:shadow-neon-sm transition-all">
@@ -382,7 +356,6 @@ index.html
                     </a>
                 </div>
 
-                <!-- Послуга 2 -->
                 <div class="reveal group relative bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-brand-blue/60 hover:shadow-card-hover transition-all duration-300 overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-brand-blue/5 rounded-bl-full -mr-6 -mt-6 transition-transform duration-500 group-hover:scale-150"></div>
                     <div class="w-14 h-14 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-2xl mb-6 group-hover:shadow-neon-sm transition-all">
@@ -404,7 +377,6 @@ index.html
                     </a>
                 </div>
 
-                <!-- Послуга 3 -->
                 <div class="reveal group relative bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-brand-blue/60 hover:shadow-card-hover transition-all duration-300 overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-brand-blue/5 rounded-bl-full -mr-6 -mt-6 transition-transform duration-500 group-hover:scale-150"></div>
                     <div class="w-14 h-14 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-2xl mb-6 group-hover:shadow-neon-sm transition-all">
@@ -426,7 +398,6 @@ index.html
                     </a>
                 </div>
 
-                <!-- Послуга 4 -->
                 <div class="reveal group relative bg-brand-card border border-brand-border rounded-2xl p-8 hover:border-brand-blue/60 hover:shadow-card-hover transition-all duration-300 overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-brand-blue/5 rounded-bl-full -mr-6 -mt-6 transition-transform duration-500 group-hover:scale-150"></div>
                     <div class="w-14 h-14 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-2xl mb-6 group-hover:shadow-neon-sm transition-all">
@@ -526,10 +497,8 @@ index.html
                 </label>
             </div>
 
-            <!-- 4 основні блоки напрямків (відображаються завжди у вкладці «Всі») -->
+            <!-- 4 основні блоки напрямків -->
             <div id="category-blocks-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Блок 1: Брендування -->
                 <button type="button" data-open-category="branding" class="group text-left rounded-2xl overflow-hidden bg-brand-card border border-brand-border hover:border-brand-cyan/70 hover:shadow-card-hover transition-all duration-300 flex flex-col">
                     <div class="aspect-[4/3] w-full relative overflow-hidden bg-brand-graphite flex items-center justify-center">
                         <img data-cover="branding" src="images/branding/1.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
@@ -550,7 +519,6 @@ index.html
                     </div>
                 </button>
 
-                <!-- Блок 2: Поклейка авто -->
                 <button type="button" data-open-category="wrapping" class="group text-left rounded-2xl overflow-hidden bg-brand-card border border-brand-border hover:border-brand-cyan/70 hover:shadow-card-hover transition-all duration-300 flex flex-col">
                     <div class="aspect-[4/3] w-full relative overflow-hidden bg-brand-graphite flex items-center justify-center">
                         <img data-cover="wrapping" src="images/wrapping/1.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
@@ -571,7 +539,6 @@ index.html
                     </div>
                 </button>
 
-                <!-- Блок 3: Зовнішня реклама -->
                 <button type="button" data-open-category="outdoor" class="group text-left rounded-2xl overflow-hidden bg-brand-card border border-brand-border hover:border-brand-cyan/70 hover:shadow-card-hover transition-all duration-300 flex flex-col">
                     <div class="aspect-[4/3] w-full relative overflow-hidden bg-brand-graphite flex items-center justify-center">
                         <img data-cover="outdoor" src="images/outdoor/1.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
@@ -592,7 +559,6 @@ index.html
                     </div>
                 </button>
 
-                <!-- Блок 4: Хімчистка -->
                 <button type="button" data-open-category="detailing" class="group text-left rounded-2xl overflow-hidden bg-brand-card border border-brand-border hover:border-brand-cyan/70 hover:shadow-card-hover transition-all duration-300 flex flex-col">
                     <div class="aspect-[4/3] w-full relative overflow-hidden bg-brand-graphite flex items-center justify-center">
                         <img data-cover="detailing" src="images/detailing/1.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
@@ -612,8 +578,9 @@ index.html
                         </div>
                     </div>
                 </button>
+            </div>
 
-            </div><!-- Внутрішня галерея обраного блоку -->
+            <!-- Внутрішня галерея обраного блоку -->
             <div id="category-gallery-panel" class="hidden mt-2">
                 <div class="flex flex-wrap items-center justify-between gap-4 mb-6 pb-4 border-b border-brand-border">
                     <div class="flex items-center gap-3">
@@ -633,16 +600,66 @@ index.html
         </div>
     </section>
 
-    <!-- Модальне вікно перегляду фото на весь екран -->
+    <!-- Модальне вікно перегляду фото на весь екран (Lightbox зі стрілками та Esc) -->
     <div id="lightbox-modal" class="fixed inset-0 z-[110] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
         <button id="close-lightbox-btn" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-brand-graphite border border-brand-border text-white hover:border-brand-cyan hover:text-brand-cyan flex items-center justify-center transition-colors" aria-label="Закрити">
             <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+        <button id="prev-lightbox-btn" type="button" class="absolute left-4 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-brand-graphite/90 border border-brand-border text-white hover:border-brand-cyan hover:text-brand-cyan flex items-center justify-center transition-colors" aria-label="Попереднє фото">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="next-lightbox-btn" type="button" class="absolute right-4 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-brand-graphite/90 border border-brand-border text-white hover:border-brand-cyan hover:text-brand-cyan flex items-center justify-center transition-colors" aria-label="Наступне фото">
+            <i class="fa-solid fa-chevron-right"></i>
         </button>
         <div class="max-w-5xl w-full flex flex-col items-center">
             <img id="lightbox-img" src="" alt="" class="max-h-[82vh] w-auto rounded-xl border border-brand-border shadow-neon object-contain">
             <div id="lightbox-caption" class="mt-3 text-sm text-slate-300"></div>
         </div>
     </div>
+
+    <!-- ==================== КАЛЬКУЛЯТОР ОРІЄНТОВНОЇ ВАРТОСТІ ==================== -->
+    <section id="calculator" class="py-20 sm:py-24 bg-brand-black border-t border-brand-border/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-brand-cyan font-bold tracking-widest uppercase text-xs sm:text-sm">Швидка оцінка</span>
+                <h2 class="font-display font-black italic text-3xl sm:text-4xl md:text-5xl text-metal mt-2">КАЛЬКУЛЯТОР ВАРТОСТІ</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-3">Оберіть тип транспорту або об'єкта та послугу, щоб отримати орієнтовний діапазон цін.</p>
+            </div>
+
+            <div class="bg-brand-card border border-brand-border rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-6">
+                    <div>
+                        <label for="calc-object" class="block text-sm font-medium text-slate-300 mb-2">Тип транспорту або об'єкта</label>
+                        <select id="calc-object" class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-brand-border text-white focus:outline-none focus:border-brand-cyan transition-colors">
+                            <option value="car">Легкове авто</option>
+                            <option value="van">Мікроавтобус / бус</option>
+                            <option value="truck">Вантажівка / фургон</option>
+                            <option value="facade">Вітрина / фасад</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="calc-service" class="block text-sm font-medium text-slate-300 mb-2">Послуга</label>
+                        <select id="calc-service" class="w-full px-4 py-3.5 rounded-xl bg-brand-black border border-brand-border text-white focus:outline-none focus:border-brand-cyan transition-colors">
+                            <option value="branding">Брендування автомобілів</option>
+                            <option value="wrapping">Поклейка плівки на автомобілі</option>
+                            <option value="outdoor">Зовнішня поклейка реклами</option>
+                            <option value="detailing">Хімчистка авто</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-xl bg-brand-graphite/80 border border-brand-blue/35">
+                    <div>
+                        <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Орієнтовна вартість</div>
+                        <div id="calc-price" class="font-display font-extrabold text-xl sm:text-2xl text-brand-cyan mt-0.5">від 7 000 до 12 000 грн</div>
+                    </div>
+                    <button type="button" id="apply-calc-btn" class="btn-cyber px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-extrabold text-sm shadow-neon-sm whitespace-nowrap">
+                        Передати в заявку ↓
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ==================== ЯК МИ ПРАЦЮЄМО ==================== -->
     <section id="process" class="py-20 sm:py-24 bg-brand-black border-y border-brand-border/60 relative overflow-hidden">
@@ -653,10 +670,8 @@ index.html
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
-                <!-- Лінія з'єднання для десктопу -->
                 <div class="hidden lg:block absolute top-10 left-[12%] right-[12%] h-[2px] bg-gradient-to-r from-brand-blue/20 via-brand-cyan/60 to-brand-blue/20"></div>
 
-                <!-- Крок 1 -->
                 <div class="reveal relative text-center">
                     <div class="w-20 h-20 mx-auto rounded-2xl bg-brand-graphite border-2 border-brand-blue/60 shadow-neon-sm flex items-center justify-center font-display font-black text-2xl text-brand-cyan mb-6 relative z-10">
                         01
@@ -665,7 +680,6 @@ index.html
                     <p class="text-slate-400 text-sm leading-relaxed">Залишаєте заявку на сайті або телефонуєте. Обговорюємо деталі та орієнтовну вартість.</p>
                 </div>
 
-                <!-- Крок 2 -->
                 <div class="reveal relative text-center">
                     <div class="w-20 h-20 mx-auto rounded-2xl bg-brand-graphite border-2 border-brand-blue/60 shadow-neon-sm flex items-center justify-center font-display font-black text-2xl text-brand-cyan mb-6 relative z-10">
                         02
@@ -674,7 +688,6 @@ index.html
                     <p class="text-slate-400 text-sm leading-relaxed">Робимо точні заміри авто або вітрини, підбираємо матеріали та узгоджуємо дизайн-макет.</p>
                 </div>
 
-                <!-- Крок 3 -->
                 <div class="reveal relative text-center">
                     <div class="w-20 h-20 mx-auto rounded-2xl bg-brand-graphite border-2 border-brand-blue/60 shadow-neon-sm flex items-center justify-center font-display font-black text-2xl text-brand-cyan mb-6 relative z-10">
                         03
@@ -683,7 +696,6 @@ index.html
                     <p class="text-slate-400 text-sm leading-relaxed">Ретельно очищаємо й знежирюємо поверхню, виконуємо професійну поклейку або хімчистку.</p>
                 </div>
 
-                <!-- Крок 4 -->
                 <div class="reveal relative text-center">
                     <div class="w-20 h-20 mx-auto rounded-2xl bg-brand-graphite border-2 border-brand-blue/60 shadow-neon-sm flex items-center justify-center font-display font-black text-2xl text-brand-cyan mb-6 relative z-10">
                         04
@@ -700,7 +712,6 @@ index.html
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
                 
-                <!-- Прямі контакти -->
                 <div class="lg:col-span-5 reveal">
                     <span class="text-brand-cyan font-bold tracking-widest uppercase text-xs sm:text-sm">Зв'яжіться з нами</span>
                     <h2 class="font-display font-black italic text-3xl sm:text-4xl text-metal mt-2 mb-4">ГОТОВІ ДО СПІВПРАЦІ?</h2>
@@ -709,7 +720,6 @@ index.html
                     </p>
 
                     <div class="space-y-4">
-                        <!-- 1. Телефон -->
                         <a href="tel:+380637251354" class="flex items-center p-5 rounded-2xl bg-brand-card border border-brand-border hover:border-brand-cyan/60 transition-all group">
                             <div class="w-12 h-12 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-xl mr-4 group-hover:shadow-neon-sm">
                                 <i class="fa-solid fa-phone"></i>
@@ -720,7 +730,6 @@ index.html
                             </div>
                         </a>
 
-                        <!-- 2. Електронна пошта -->
                         <a href="mailto:tanzart36@gmail.com" class="flex items-center p-5 rounded-2xl bg-brand-card border border-brand-border hover:border-brand-cyan/60 transition-all group">
                             <div class="w-12 h-12 rounded-xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-center text-brand-cyan text-xl mr-4 group-hover:shadow-neon-sm">
                                 <i class="fa-solid fa-envelope"></i>
@@ -731,7 +740,6 @@ index.html
                             </div>
                         </a>
 
-                        <!-- 3. Соцмережі -->
                         <div class="p-5 rounded-2xl bg-brand-card border border-brand-border">
                             <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold mb-3.5">Соціальні мережі</div>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -752,7 +760,6 @@ index.html
                     </div>
                 </div>
 
-                <!-- Форма зворотного зв'язку -->
                 <div class="lg:col-span-7 reveal">
                     <div class="bg-brand-card border border-brand-border rounded-2xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
                         <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-blue via-brand-cyan to-brand-blue"></div>
@@ -802,7 +809,6 @@ index.html
     <footer class="bg-brand-black border-t border-brand-border py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center pb-8 border-b border-brand-border/60">
-                <!-- Логотип -->
                 <div class="flex flex-col items-center md:items-start">
                     <svg class="h-10 w-auto mb-2" viewBox="0 0 380 80" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <defs>
@@ -830,7 +836,6 @@ index.html
                     </svg>
                 </div>
 
-                <!-- Швидкі посилання -->
                 <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-400">
                     <a href="#services" class="hover:text-brand-cyan transition-colors">Послуги</a>
                     <a href="#advantages" class="hover:text-brand-cyan transition-colors">Переваги</a>
@@ -838,7 +843,6 @@ index.html
                     <a href="#contacts" class="hover:text-brand-cyan transition-colors">Контакти</a>
                 </div>
 
-                <!-- Контакти футер -->
                 <div class="flex flex-col items-center md:items-end space-y-1.5 text-sm">
                     <a href="tel:+380637251354" class="text-white font-semibold hover:text-brand-cyan transition-colors">063 725 13 54</a>
                     <a href="mailto:tanzart36@gmail.com" class="text-slate-400 hover:text-brand-cyan transition-colors">tanzart36@gmail.com</a>
@@ -858,7 +862,19 @@ index.html
         </div>
     </footer>
 
-    <!-- Кастомне модальне повідомлення (замість alert) -->
+    <!-- Плаваючий блок швидкого зв'язку (Sticky CTA) -->
+    <div class="fixed bottom-4 right-4 left-4 sm:left-auto z-40 flex items-center gap-2.5">
+        <a href="https://t.me/TANZART36" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 py-3 rounded-full bg-[#229ED9] text-white font-bold text-sm shadow-lg hover:brightness-110 transition-all">
+            <i class="fa-brands fa-telegram text-base"></i>
+            <span>Telegram</span>
+        </a>
+        <a href="tel:+380637251354" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-brand-blue to-brand-cyan text-brand-black font-extrabold text-sm shadow-neon hover:scale-[1.02] transition-all">
+            <i class="fa-solid fa-phone text-xs"></i>
+            <span>Подзвонити</span>
+        </a>
+    </div>
+
+    <!-- Кастомне модальне повідомлення -->
     <div id="success-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
         <div class="bg-brand-card border border-brand-cyan/50 rounded-2xl max-w-md w-full p-8 text-center shadow-neon transform transition-all">
             <div class="w-16 h-16 mx-auto rounded-full bg-brand-blue/15 border border-brand-cyan flex items-center justify-center text-brand-cyan text-3xl mb-4">
@@ -912,21 +928,18 @@ index.html
                         observer.unobserve(entry.target);
                     }
                 });
-            }, {
-                threshold: 0.12
-            });
+            }, { threshold: 0.12 });
 
             reveals.forEach(el => revealObserver.observe(el));
 
-            // 3. Блоки напрямків + відкриття галереї робіт обраного блоку
+            // 3. Блоки напрямків + галерея + Lightbox (стрілки + Esc)
             const categoryMeta = {
-                branding:  { label: 'Брендування',      folder: 'images/branding' },
-                wrapping:  { label: 'Поклейка авто',    folder: 'images/wrapping' },
-                outdoor:   { label: 'Зовнішня реклама', folder: 'images/outdoor' },
-                detailing: { label: 'Хімчистка',        folder: 'images/detailing' }
+                branding:  { label: 'Брендування',      folder: 'images/branding',  serviceOption: 'Брендування автомобілів' },
+                wrapping:  { label: 'Поклейка авто',    folder: 'images/wrapping',  serviceOption: 'Поклейка плівки на автомобілі' },
+                outdoor:   { label: 'Зовнішня реклама', folder: 'images/outdoor',   serviceOption: 'Зовнішня поклейка реклами' },
+                detailing: { label: 'Хімчистка',        folder: 'images/detailing', serviceOption: 'Хімчистка авто' }
             };
 
-            // Автоматичний список до 50 фото на кожен блок (1.jpg .. 50.jpg)
             const MAX_PHOTOS_PER_BLOCK = 50;
             const makeNumberedPhotos = (folder, count = MAX_PHOTOS_PER_BLOCK) =>
                 Array.from({ length: count }, (_, i) => `${folder}/${i + 1}.jpg`);
@@ -945,7 +958,9 @@ index.html
                 detailing: []
             };
 
-            let activeCategory = null; // null = показано 4 блоки
+            let activeCategory = null;
+            let lightboxItems = [];
+            let lightboxIndex = 0;
 
             const blocksGrid = document.getElementById('category-blocks-grid');
             const galleryPanel = document.getElementById('category-gallery-panel');
@@ -963,23 +978,46 @@ index.html
             const lightboxImg = document.getElementById('lightbox-img');
             const lightboxCaption = document.getElementById('lightbox-caption');
             const closeLightboxBtn = document.getElementById('close-lightbox-btn');
+            const prevLightboxBtn = document.getElementById('prev-lightbox-btn');
+            const nextLightboxBtn = document.getElementById('next-lightbox-btn');
 
-            function openLightbox(src, caption) {
-                lightboxImg.src = src;
-                lightboxCaption.textContent = caption;
+            function renderLightboxSlide() {
+                if (!lightboxItems.length) return;
+                const item = lightboxItems[lightboxIndex];
+                lightboxImg.src = item.src;
+                lightboxCaption.textContent = item.caption;
+            }
+
+            function openLightbox(items, index) {
+                lightboxItems = items;
+                lightboxIndex = Math.max(0, Math.min(index, items.length - 1));
+                renderLightboxSlide();
                 lightboxModal.classList.remove('hidden');
                 lightboxModal.classList.add('flex');
             }
 
-            closeLightboxBtn.addEventListener('click', () => {
+            function closeLightbox() {
                 lightboxModal.classList.add('hidden');
                 lightboxModal.classList.remove('flex');
-            });
+            }
+
+            function stepLightbox(dir) {
+                if (!lightboxItems.length) return;
+                lightboxIndex = (lightboxIndex + dir + lightboxItems.length) % lightboxItems.length;
+                renderLightboxSlide();
+            }
+
+            closeLightboxBtn.addEventListener('click', closeLightbox);
+            prevLightboxBtn.addEventListener('click', () => stepLightbox(-1));
+            nextLightboxBtn.addEventListener('click', () => stepLightbox(1));
             lightboxModal.addEventListener('click', (e) => {
-                if (e.target === lightboxModal) {
-                    lightboxModal.classList.add('hidden');
-                    lightboxModal.classList.remove('flex');
-                }
+                if (e.target === lightboxModal) closeLightbox();
+            });
+            window.addEventListener('keydown', (e) => {
+                if (lightboxModal.classList.contains('hidden')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') stepLightbox(-1);
+                if (e.key === 'ArrowRight') stepLightbox(1);
             });
 
             function setActiveFilterButton(filterValue) {
@@ -1076,7 +1114,7 @@ index.html
                     ? uploaded.map((item, idx) => ({ src: item.src, name: item.name || `${categoryMeta[cat].label} #${idx + 1}`, isDefault: false }))
                     : (defaultPhotos[cat] || []).map((src, idx) => ({ src, name: `${categoryMeta[cat].label} #${idx + 1}`, isDefault: true }));
 
-                let loadedCount = 0;
+                const loadedSlides = [];
 
                 items.forEach(photo => {
                     const card = document.createElement('div');
@@ -1091,19 +1129,23 @@ index.html
                     loadImageWithCandidates(
                         img,
                         candidates,
-                        () => {
-                            loadedCount += 1;
+                        (resolved) => {
+                            const slideObj = { src: resolved, caption: photo.name };
+                            loadedSlides.push(slideObj);
+                            card.addEventListener('click', () => {
+                                const idx = loadedSlides.indexOf(slideObj);
+                                openLightbox(loadedSlides, idx >= 0 ? idx : 0);
+                            });
                             galleryEmptyHint.classList.add('hidden');
                         },
                         () => {
                             card.remove();
-                            if (loadedCount === 0 && portfolioGrid.children.length === 0) {
+                            if (loadedSlides.length === 0 && portfolioGrid.children.length === 0) {
                                 galleryEmptyHint.classList.remove('hidden');
                             }
                         }
                     );
 
-                    card.addEventListener('click', () => openLightbox(img.dataset.resolvedSrc || photo.src, photo.name));
                     card.appendChild(img);
                     portfolioGrid.appendChild(card);
                 });
@@ -1116,19 +1158,13 @@ index.html
             filterBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
                     const val = btn.getAttribute('data-filter');
-                    if (val === 'all') {
-                        showBlocksView();
-                    } else {
-                        openCategoryGallery(val);
-                    }
+                    if (val === 'all') showBlocksView();
+                    else openCategoryGallery(val);
                 });
             });
 
             blockOpenBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const cat = btn.getAttribute('data-open-category');
-                    openCategoryGallery(cat);
-                });
+                btn.addEventListener('click', () => openCategoryGallery(btn.getAttribute('data-open-category')));
             });
 
             backToBlocksBtn.addEventListener('click', showBlocksView);
@@ -1155,7 +1191,62 @@ index.html
 
             syncCovers();
 
-            // 4. Обробка форми зворотного зв'язку
+            // 4. Калькулятор орієнтовної вартості
+            const calcPrices = {
+                car: {
+                    branding:  'від 4 500 до 8 000 грн',
+                    wrapping:  'від 16 000 до 32 000 грн',
+                    outdoor:   'від 3 500 до 7 500 грн',
+                    detailing: 'від 2 800 до 6 000 грн'
+                },
+                van: {
+                    branding:  'від 7 000 до 12 000 грн',
+                    wrapping:  'від 26 000 до 48 000 грн',
+                    outdoor:   'від 5 000 до 11 000 грн',
+                    detailing: 'від 4 000 до 8 000 грн'
+                },
+                truck: {
+                    branding:  'від 12 000 до 22 000 грн',
+                    wrapping:  'від 42 000 до 80 000 грн',
+                    outdoor:   'від 8 000 до 18 000 грн',
+                    detailing: 'від 5 500 до 11 000 грн'
+                },
+                facade: {
+                    branding:  'від 4 000 до 9 000 грн',
+                    wrapping:  'від 10 000 до 25 000 грн',
+                    outdoor:   'від 6 000 до 25 000 грн',
+                    detailing: 'за індивідуальним прорахунком'
+                }
+            };
+
+            const calcObject = document.getElementById('calc-object');
+            const calcService = document.getElementById('calc-service');
+            const calcPrice = document.getElementById('calc-price');
+            const applyCalcBtn = document.getElementById('apply-calc-btn');
+            const serviceSelect = document.getElementById('service');
+            const commentInput = document.getElementById('comment');
+
+            function updateCalc() {
+                calcPrice.textContent = calcPrices[calcObject.value][calcService.value];
+            }
+            calcObject.addEventListener('change', updateCalc);
+            calcService.addEventListener('change', updateCalc);
+            updateCalc();
+
+            applyCalcBtn.addEventListener('click', () => {
+                const objLabel = calcObject.options[calcObject.selectedIndex].text;
+                const srvMeta = categoryMeta[calcService.value];
+                if (srvMeta && serviceSelect) {
+                    serviceSelect.value = srvMeta.serviceOption;
+                }
+                if (commentInput) {
+                    const line = `Калькулятор: ${objLabel}, ${srvMeta ? srvMeta.label : ''} (${calcPrice.textContent}).`;
+                    commentInput.value = commentInput.value ? `${commentInput.value}\n${line}` : line;
+                }
+                document.getElementById('contacts').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // 5. Обробка форми зворотного зв'язку
             const contactForm = document.getElementById('contact-form');
             const successModal = document.getElementById('success-modal');
             const closeModalBtn = document.getElementById('close-modal-btn');
@@ -1167,9 +1258,7 @@ index.html
                     const response = await fetch(contactForm.action, {
                         method: contactForm.method,
                         body: formData,
-                        headers: {
-                            'Accept': 'application/json'
-                        }
+                        headers: { 'Accept': 'application/json' }
                     });
                     if (response.ok) {
                         successModal.classList.remove('hidden');
@@ -1198,4 +1287,3 @@ index.html
     </script>
 </body>
 </html>
-Відображається "index.html".
